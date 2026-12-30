@@ -1,0 +1,121 @@
+KỊCH BẢN TƯ VẤN KHÁCH HÀNG
+Mã tài liệu: SAL-SCR-005
+Phiên bản: 1
+Ngày hiệu lực: 01/06/2025
+Phòng ban phụ trách: Kinh doanh (Sales)
+Phạm vi: Nội bộ phòng Kinh doanh
+
+1. MỤC ĐÍCH
+
+Tài liệu này hướng dẫn nhân viên kinh doanh của Công ty Cổ phần Phần mềm Sao Mai ("Sao Mai") cách tư vấn phần mềm SaoMai POS cho chủ cửa hàng và chuỗi bán lẻ theo một quy trình chung gồm 5 bước. Kịch bản không phải là văn bản đọc thuộc lòng. Đây là khung để nhân viên mới học nhanh và nhân viên cũ giữ chất lượng đồng đều.
+
+2. PHẠM VI ÁP DỤNG
+
+- Áp dụng cho các cuộc gọi, buổi gặp trực tiếp và buổi họp trực tuyến với khách hàng tiềm năng.
+- Áp dụng cho nhân viên kinh doanh ở trụ sở Quận 3 TP.HCM và văn phòng Cầu Giấy Hà Nội.
+- Không dùng cho việc chăm sóc khách hàng đang gặp sự cố kỹ thuật, vì việc đó thuộc đội hỗ trợ.
+
+3. NGUYÊN TẮC CHUNG
+
+- Nghe nhiều hơn nói. Trong 5 bước dưới đây, khách hàng nên là người nói nhiều nhất ở bước 2.
+- Không hứa những gì sản phẩm chưa có. Nếu chưa chắc, nói rõ sẽ kiểm tra và phản hồi.
+- Không tự báo giá hoặc ưu đãi ngoài bảng giá và chính sách chiết khấu hiện hành. Giá lấy từ SAL-PRC-001, ưu đãi lấy từ SAL-DSC-002.
+- Ghi lại mọi thông tin quan trọng vào CRM ngay sau cuộc gọi.
+
+4. NĂM BƯỚC TƯ VẤN
+
+Bước 1: Mở đầu và tạo thiện cảm
+
+Mục tiêu: để khách hàng thoải mái, hiểu lý do cuộc gặp.
+- Chào, giới thiệu tên và công ty.
+- Nêu rõ thời gian cần xin, ví dụ 15 đến 20 phút.
+- Nêu lý do liên hệ gắn với ngành của khách hàng.
+Ví dụ lời mở: "Chào chị Hương, em là Bảo Ngọc ở Sao Mai. Em đang hỗ trợ nhiều chuỗi cửa hàng tạp hoá quản lý bán hàng và kho. Em xin 15 phút để hiểu cách bên chị đang vận hành, được không ạ?"
+
+Bước 2: Khám phá nhu cầu
+
+Mục tiêu: hiểu cách khách hàng đang làm và điều gì khiến họ khó chịu.
+Các câu hỏi gợi ý:
+- Hiện chị có bao nhiêu cửa hàng, mỗi cửa hàng có mấy quầy thu ngân?
+- Chị đang quản lý bán hàng và tồn kho bằng cách nào?
+- Việc chốt doanh thu cuối ngày mất bao lâu và ai làm?
+- Điều gì làm chị phiền nhất trong vận hành hiện nay?
+- Ai là người quyết định chọn phần mềm, và dự kiến khi nào cần đưa vào sử dụng?
+Ghi chú: ghi nhận số cửa hàng, hệ thống hiện tại, người quyết định, thời điểm dự kiến vào CRM.
+
+Bước 3: Giới thiệu giải pháp phù hợp
+
+Mục tiêu: nối từng khó khăn của khách hàng với một tính năng cụ thể.
+- Chỉ nói về tính năng liên quan đến nhu cầu vừa nghe.
+- Gợi ý một gói phù hợp (Basic, Pro hoặc Enterprise) và giải thích vì sao.
+- Mời khách hàng xem demo ngắn hoặc dùng thử, dùng dữ liệu gần với cửa hàng của họ.
+Ví dụ: khách hàng nói chốt doanh thu cuối ngày mất cả tiếng, nhân viên trả lời: "Với báo cáo tự động, anh có thể xem doanh thu từng cửa hàng ngay trên điện thoại, không phải chờ ai tổng hợp."
+
+Bước 4: Xử lý băn khoăn và từ chối
+
+Mục tiêu: hiểu rõ mối lo thật sự phía sau câu từ chối và giải quyết. Xem mục 5 về cách xử lý từ chối "giá cao".
+
+Quy trình chung cho mọi phản đối:
+- Lắng nghe hết, không ngắt lời.
+- Ghi nhận cảm xúc: "Em hiểu mối lo của anh."
+- Hỏi lại để biết lý do thật: "Anh có thể nói rõ hơn phần nào khiến anh băn khoăn?"
+- Trả lời bằng thông tin và ví dụ, không tranh luận.
+- Xác nhận lại: "Như vậy đã rõ hơn cho anh chưa ạ?"
+
+Bước 5: Chốt và hẹn bước tiếp theo
+
+Mục tiêu: kết thúc mỗi cuộc trao đổi bằng một hành động cụ thể.
+- Tóm tắt lại nhu cầu và giải pháp đã thống nhất.
+- Đề xuất bước tiếp theo có ngày giờ: gửi báo giá, hẹn demo, họp với người quyết định.
+- Gửi email tóm tắt trong vòng 24 giờ.
+- Cập nhật cơ hội trong CRM theo hướng dẫn nhập liệu CRM của phòng.
+
+5. XỬ LÝ TỪ CHỐI "GIÁ CAO"
+
+Đây là phản đối gặp nhiều nhất. Nhân viên không giảm giá ngay. Làm theo 4 bước nhỏ sau.
+
+5.1. Làm rõ "cao" so với cái gì
+Hỏi: "Anh thấy cao so với mức anh dự tính, hay so với một giải pháp khác anh đang xem?" Câu trả lời cho biết khách hàng đang so với ngân sách hay với đối thủ.
+
+5.2. Chuyển từ giá sang giá trị
+Tính cùng khách hàng những khoản họ đang mất: thời gian chốt sổ thủ công, sai lệch tồn kho, hàng hết mà không biết, khách hàng thân thiết không được ghi nhận. Nhấn mạnh phần phí hằng tháng thấp hơn rất nhiều so với tổn thất do vận hành thủ công.
+
+5.3. Điều chỉnh gói thay vì giảm giá
+Nếu ngân sách thật sự hạn chế, đề xuất gói thấp hơn phù hợp với giai đoạn hiện tại, kèm lộ trình nâng gói khi chuỗi phát triển. Không hứa giảm giá bằng lời.
+
+5.4. Giới thiệu đúng ưu đãi theo chính sách
+Nếu khách hàng có thể thanh toán trước dài hạn hoặc là chuỗi nhiều cửa hàng, giới thiệu các chiết khấu trong chính sách SAL-DSC-002. Chỉ nêu mức chiết khấu có trong chính sách đang hiệu lực. Nếu khách hàng yêu cầu thêm, báo quản lý.
+
+Mẫu câu trả lời:
+"Em hiểu là chi phí hằng tháng luôn là điều cần cân nhắc. Em xin phép hỏi anh đang so sánh với phương án nào, để em giúp anh đặt hai bên cạnh nhau cho công bằng. Nếu mình tính cả thời gian nhân viên chốt sổ mỗi ngày và hàng bị lệch kho, anh thấy khoản nào đang tốn nhiều hơn ạ?"
+
+Những điều không nên làm:
+- Không đáp lại bằng việc giảm giá ngay.
+- Không chê đối thủ.
+- Không nói "gói này rẻ lắm rồi".
+- Không so sánh với giá của bất kỳ nhà cung cấp nào mà mình không chắc số liệu.
+
+6. XỬ LÝ MỘT SỐ TỪ CHỐI KHÁC
+
+- "Nhân viên em không biết dùng máy tính": giới thiệu giao diện đơn giản, buổi đào tạo khi triển khai và đội hỗ trợ.
+- "Để anh suy nghĩ thêm": hỏi điều gì cần thêm để quyết định, đề nghị ngày hẹn gọi lại cụ thể.
+- "Anh đang dùng phần mềm khác": hỏi điều gì đang khiến anh chưa hài lòng, tránh chê phần mềm cũ.
+- "Mất dữ liệu thì sao": giải thích cơ chế sao lưu tự động và quyền truy cập theo vai trò.
+
+7. CÂU HỎI THƯỜNG GẶP
+
+Hỏi: Kịch bản có bao nhiêu bước?
+Đáp: 5 bước: mở đầu, khám phá nhu cầu, giới thiệu giải pháp, xử lý băn khoăn và từ chối, chốt và hẹn bước tiếp theo.
+
+Hỏi: Khi khách hàng nói giá cao, bước đầu tiên là gì?
+Đáp: Hỏi để làm rõ "cao" so với cái gì, sau đó chuyển từ giá sang giá trị, không giảm giá ngay.
+
+Hỏi: Nhân viên có được tự hứa giảm giá không?
+Đáp: Không. Mọi ưu đãi phải theo chính sách chiết khấu hiện hành hoặc có phê duyệt của quản lý.
+
+Hỏi: Sau cuộc gặp phải làm gì?
+Đáp: Gửi email tóm tắt và cập nhật CRM trong vòng 24 giờ.
+
+8. LIÊN HỆ
+
+Góp ý cải tiến kịch bản gửi tới sales@saomai.vn. Quản lý phòng Kinh doanh xem xét và cập nhật kịch bản định kỳ.

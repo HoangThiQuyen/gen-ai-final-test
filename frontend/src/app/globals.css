@@ -1,0 +1,167 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* dark mode follows the .dark class set by next-themes (not only the OS setting) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Theme: Color Hunt "Navy và teal" (071B2B 167D8D B9E4E8 EEEEEE), rule 60-30-10.
+ * - Accent #167D8D ONLY for primary buttons and citation chips.
+ * - Green / amber / red ONLY for status chips (ready / processing / failed, 403).
+ * - No colors outside this file. All text pairs checked >= 4.5:1 (WCAG AA), light and dark.
+ * - Dark mode: same navy/teal family; teal is lifted to #2BB3C6 with navy text on it,
+ *   because white on #167D8D over a dark card would fail contrast for links.
+ */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-be-vietnam);
+  --font-heading: var(--font-be-vietnam);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  /* status chips: text-ready bg-ready-bg, etc. */
+  --color-ready: var(--status-ready);
+  --color-ready-bg: var(--status-ready-bg);
+  --color-processing: var(--status-processing);
+  --color-processing-bg: var(--status-processing-bg);
+  --color-failed: var(--status-failed);
+  --color-failed-bg: var(--status-failed-bg);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* 60%: neutral surfaces */
+  --background: #eeeeee;          /* page */
+  --card: #ffffff;                /* cards */
+  --popover: #ffffff;
+  --border: #d2dcda;
+  --input: #d2dcda;
+  --foreground: #14232a;          /* main text */
+  --card-foreground: #14232a;
+  --popover-foreground: #14232a;
+  --muted: #eeeeee;
+  --muted-foreground: #58696e;    /* secondary text */
+
+  /* 30%: navy sidebar */
+  --sidebar: #071b2b;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #167d8d;     /* active nav item */
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: color-mix(in oklab, #167d8d 30%, #071b2b); /* hover, derived from palette */
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: color-mix(in oklab, #ffffff 12%, #071b2b);
+  --sidebar-ring: #b9e4e8;
+
+  /* 10%: teal accent */
+  --primary: #167d8d;             /* primary button + citation chip */
+  --primary-foreground: #ffffff;
+  --ring: #167d8d;
+
+  /* light teal: user chat bubble + evidence highlight */
+  --secondary: #b9e4e8;
+  --secondary-foreground: #14232a;
+  --accent: #b9e4e8;
+  --accent-foreground: #14232a;
+
+  /* status only */
+  --status-ready: #2b7647;
+  --status-ready-bg: #dbeee1;
+  --status-processing: #805a0e;
+  --status-processing-bg: #f4e8c8;
+  --status-failed: #ae3a2e;
+  --status-failed-bg: #f6deda;
+  --destructive: #ae3a2e;
+
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: #0b1824;
+  --card: #10222f;
+  --popover: #10222f;
+  --border: #1f3747;
+  --input: #2a4556;
+  --foreground: #e3ecee;
+  --card-foreground: #e3ecee;
+  --popover-foreground: #e3ecee;
+  --muted: #162b3a;
+  --muted-foreground: #9aaeb4;
+
+  --sidebar: #050f18;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #2bb3c6;
+  --sidebar-primary-foreground: #071b2b;
+  --sidebar-accent: color-mix(in oklab, #2bb3c6 22%, #050f18);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: color-mix(in oklab, #ffffff 10%, #050f18);
+  --sidebar-ring: #b9e4e8;
+
+  --primary: #2bb3c6;
+  --primary-foreground: #071b2b;
+  --ring: #2bb3c6;
+
+  --secondary: #1b4c57;
+  --secondary-foreground: #e3ecee;
+  --accent: #1b4c57;
+  --accent-foreground: #e3ecee;
+
+  --status-ready: #7ccb98;
+  --status-ready-bg: #14301f;
+  --status-processing: #e5c06a;
+  --status-processing-bg: #352a10;
+  --status-failed: #f0998c;
+  --status-failed-bg: #3a1b17;
+  --destructive: #f0998c;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  /* Respect "reduce motion": kill animations and transitions */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

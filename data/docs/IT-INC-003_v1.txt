@@ -1,0 +1,131 @@
+QUY TRÌNH XỬ LÝ SỰ CỐ IT
+Mã tài liệu: IT-INC-003
+Phiên bản: 1
+Ngày hiệu lực: 01/03/2025
+Phòng ban phụ trách: Công nghệ thông tin (IT)
+Phạm vi: Nội bộ phòng Công nghệ thông tin
+
+1. MỤC ĐÍCH VÀ PHẠM VI
+
+1.1. Mục đích
+Quy trình này quy định cách tiếp nhận, phân loại, xử lý và đóng các sự cố công nghệ thông tin tại Công ty Cổ phần Phần mềm Sao Mai. Mục tiêu là khôi phục dịch vụ nhanh nhất, giảm thiểu ảnh hưởng đến nhân viên và khách hàng dùng SaoMai POS, đồng thời rút kinh nghiệm để sự cố không lặp lại.
+
+1.2. Phạm vi áp dụng
+- Sự cố của hạ tầng nội bộ: mạng, máy chủ, email, VPN, hệ thống chấm công, kho tài liệu.
+- Sự cố của dịch vụ SaoMai POS đang chạy cho khách hàng.
+- Sự cố thiết bị làm việc của nhân viên tại Quận 3 TP.HCM và văn phòng Cầu Giấy, Hà Nội.
+- Sự cố an toàn thông tin như nghi ngờ lộ tài khoản, mã độc.
+
+1.3. Định nghĩa
+- Sự cố: sự kiện làm gián đoạn hoặc suy giảm chất lượng một dịch vụ IT so với bình thường.
+- Mức ưu tiên (P1, P2, P3): thứ tự khẩn cấp quyết định thời gian phản hồi.
+- Thời gian phản hồi: khoảng thời gian từ lúc IT nhận sự cố đến lúc có người xử lý xác nhận và bắt đầu làm việc.
+- Người trực (on-call): kỹ sư IT được phân công nhận cảnh báo ngoài giờ.
+
+2. PHÂN LOẠI MỨC ƯU TIÊN VÀ THỜI GIAN PHẢN HỒI
+
+2.1. Bảng mức ưu tiên
+
+Mức P1 - Nghiêm trọng
+Mô tả: dịch vụ trọng yếu ngừng hoàn toàn hoặc ảnh hưởng nhiều khách hàng, ví dụ SaoMai POS không thể bán hàng, mất toàn bộ mạng văn phòng, nghi ngờ rò rỉ dữ liệu.
+Thời gian phản hồi: 15 phút.
+
+Mức P2 - Cao
+Mô tả: dịch vụ suy giảm đáng kể hoặc một nhóm người dùng không làm việc được, nhưng còn giải pháp tạm.
+Thời gian phản hồi: 1 giờ.
+
+Mức P3 - Thường
+Mô tả: sự cố ảnh hưởng cá nhân hoặc nhỏ lẻ, yêu cầu hỗ trợ thông thường, ví dụ quên mật khẩu, lỗi máy in, cài phần mềm.
+Thời gian phản hồi: 1 ngày làm việc.
+
+2.2. Tóm tắt thời gian phản hồi
+- P1: phản hồi trong 15 phút.
+- P2: phản hồi trong 1 giờ.
+- P3: phản hồi trong 1 ngày làm việc.
+
+2.3. Lưu ý về thời gian
+Với P1 và P2, thời gian phản hồi được tính 24 giờ mỗi ngày, kể cả cuối tuần và ngày lễ, nhờ ca trực. Với P3, chỉ tính trong giờ làm việc. Thời gian phản hồi khác với thời gian khắc phục hoàn toàn. Mục tiêu khắc phục được nhóm xử lý thông báo cho người báo sự cố sau khi đánh giá ban đầu.
+
+2.4. Nguyên tắc nâng hoặc hạ mức
+- Sự cố có thể được nâng mức khi phạm vi ảnh hưởng rộng hơn dự kiến.
+- Chỉ trưởng nhóm IT hoặc người trực mới được hạ mức ưu tiên và phải ghi lý do.
+- Sự cố P3 chưa giải quyết sau 3 ngày làm việc được xem xét nâng thành P2.
+
+3. QUY TRÌNH XỬ LÝ
+
+3.1. Tiếp nhận
+Nhân viên báo sự cố qua một trong các kênh sau:
+- Cổng hỗ trợ IT nội bộ, kênh chính cho P2 và P3.
+- Email it-support@saomai.vn.
+- Đường dây nóng của người trực dành cho P1, số được công bố trên cổng nội bộ.
+Khi báo, cần nêu: họ tên, phòng ban, hiện tượng, thời điểm bắt đầu, phạm vi ảnh hưởng và ảnh chụp lỗi nếu có.
+
+3.2. Ghi nhận và phân loại
+IT tạo phiếu sự cố, gán mã, xác định mức ưu tiên theo mục 2 và giao cho người xử lý. Người báo sự cố nhận thông báo xác nhận.
+
+3.3. Chẩn đoán và xử lý
+Người xử lý xác định nguyên nhân, áp dụng giải pháp tạm thời để khôi phục dịch vụ trước, sau đó tìm nguyên nhân gốc. Mọi bước xử lý được ghi vào phiếu.
+
+3.4. Leo thang
+- Nếu người xử lý đầu tiên chưa giải quyết được trong thời gian hợp lý, chuyển lên trưởng nhóm IT.
+- Sự cố P1 chưa có hướng khắc phục sau 1 giờ được báo cho trưởng phòng IT và Ban Giám đốc.
+- Sự cố ảnh hưởng thảm hoạ vượt khả năng xử lý thông thường kích hoạt kế hoạch IT-DRP-007.
+
+3.5. Thông báo
+- P1: IT gửi thông báo ban đầu đến toàn công ty và bộ phận chăm sóc khách hàng, cập nhật tiến độ định kỳ cho đến khi khôi phục.
+- P2: thông báo cho nhóm bị ảnh hưởng và quản lý liên quan.
+- P3: cập nhật qua phiếu hỗ trợ.
+
+3.6. Đóng sự cố
+Phiếu chỉ được đóng khi người báo sự cố xác nhận dịch vụ đã hoạt động bình thường hoặc không phản hồi sau 2 ngày làm việc kể từ lần liên hệ cuối.
+
+4. ĐÁNH GIÁ SAU SỰ CỐ
+
+4.1. Báo cáo sau sự cố (post-incident review)
+Mọi sự cố P1 và các sự cố P2 lặp lại phải có báo cáo trong vòng 5 ngày làm việc sau khi đóng, gồm:
+- Diễn biến theo thời gian.
+- Nguyên nhân gốc.
+- Ảnh hưởng đến người dùng và khách hàng.
+- Biện pháp khắc phục và phòng ngừa, kèm người chịu trách nhiệm và hạn hoàn thành.
+
+4.2. Nguyên tắc không đổ lỗi
+Báo cáo tập trung vào quy trình và hệ thống, không quy lỗi cá nhân, nhằm khuyến khích báo cáo trung thực.
+
+4.3. Theo dõi chỉ số
+Phòng IT theo dõi hằng tháng: số sự cố theo mức, tỷ lệ phản hồi đúng hạn, thời gian khắc phục trung bình và số sự cố lặp lại.
+
+5. TRÁCH NHIỆM
+
+- Nhân viên: báo sự cố kịp thời, cung cấp đủ thông tin, hợp tác khi được yêu cầu kiểm tra.
+- Người trực: nhận cảnh báo, phản hồi đúng thời hạn, ghi chép phiếu.
+- Trưởng nhóm IT: phân công, leo thang, duyệt thay đổi mức ưu tiên.
+- Trưởng phòng IT: bảo đảm nguồn lực, báo cáo Ban Giám đốc.
+- Chăm sóc khách hàng: trao đổi với khách hàng bị ảnh hưởng theo thông tin từ IT.
+
+6. VÍ DỤ MINH HOẠ
+
+Ví dụ 1 (P1). Lúc 21 giờ tối thứ Sáu, nhiều khách hàng báo máy POS không thể in hoá đơn do dịch vụ thanh toán ngừng. Người trực là anh Hồ Gia Bảo nhận cảnh báo và phản hồi trong vòng 15 phút, mở phiếu P1, thông báo toàn công ty và xử lý ngay trong đêm.
+
+Ví dụ 2 (P2). Hệ thống chấm công chạy chậm ở văn phòng Hà Nội, nhiều người đăng nhập khó nhưng vẫn dùng được. Sự cố xếp P2, IT phản hồi trong vòng 1 giờ.
+
+Ví dụ 3 (P3). Chị Lưu Thuỳ Dung xin cài thêm phần mềm đọc tệp. Sự cố xếp P3, IT phản hồi trong vòng 1 ngày làm việc.
+
+7. CÂU HỎI THƯỜNG GẶP
+
+Hỏi: Sự cố P1 được phản hồi trong bao lâu?
+Đáp: 15 phút.
+
+Hỏi: P2 và P3 thì sao?
+Đáp: P2 phản hồi trong 1 giờ, P3 phản hồi trong 1 ngày làm việc.
+
+Hỏi: Tôi bị quên mật khẩu thì xếp mức nào?
+Đáp: Thường là P3.
+
+Hỏi: Sự cố xảy ra vào cuối tuần có được xử lý không?
+Đáp: Có đối với P1 và P2 nhờ ca trực. P3 xử lý vào giờ làm việc.
+
+Hỏi: Ai quyết định mức ưu tiên?
+Đáp: IT phân loại khi tiếp nhận. Nếu bạn thấy mức chưa đúng, hãy phản hồi trong phiếu để trưởng nhóm IT xem xét.
+
+8. LIÊN HỆ
+Email: it-support@saomai.vn. Với sự cố P1 ngoài giờ, gọi đường dây nóng của người trực công bố trên cổng nội bộ.

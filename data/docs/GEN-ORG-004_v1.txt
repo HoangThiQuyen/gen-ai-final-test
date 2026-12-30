@@ -1,0 +1,129 @@
+SƠ ĐỒ TỔ CHỨC VÀ ĐẦU MỐI PHÒNG BAN
+Mã tài liệu: GEN-ORG-004
+Phiên bản: 1
+Ngày hiệu lực: 01/01/2026
+Phòng ban phụ trách: Nhân sự (HR)
+Phạm vi: Công khai toàn công ty
+
+1. GIỚI THIỆU
+
+1.1. Mục đích
+Tài liệu này mô tả cơ cấu tổ chức của Công ty Cổ phần Phần mềm Sao Mai (Sao Mai) và cung cấp thông tin đầu mối để nhân viên biết nên liên hệ ai, qua kênh nào khi cần hỗ trợ. Tài liệu đặc biệt hữu ích cho nhân viên mới.
+
+1.2. Thông tin chung về công ty
+- Tên đầy đủ: Công ty Cổ phần Phần mềm Sao Mai
+- Lĩnh vực: phần mềm quản lý bán hàng (SaaS) cho chuỗi bán lẻ vừa và nhỏ, sản phẩm chính là SaoMai POS
+- Quy mô: khoảng 180 nhân viên
+- Trụ sở chính: Quận 3, TP.HCM
+- Văn phòng phụ: Cầu Giấy, Hà Nội
+- Tên miền email: saomai.vn
+
+2. CƠ CẤU TỔ CHỨC
+
+2.1. Tổng quan
+Sao Mai vận hành với ba phòng ban chính, báo cáo trực tiếp lên Ban Giám đốc:
+
+  Ban Giám đốc
+  |
+  +-- Phòng Nhân sự (HR)
+  |
+  +-- Phòng Kinh doanh (Sales)
+  |
+  +-- Phòng Công nghệ thông tin (IT)
+
+2.2. Ban Giám đốc
+Ban Giám đốc định hướng chiến lược, phê duyệt ngân sách và giám sát hoạt động của ba phòng ban. Các chính sách toàn công ty do Ban Giám đốc phê duyệt trước khi ban hành.
+
+2.3. Phòng Nhân sự (HR)
+Chức năng chính:
+- Tuyển dụng và tiếp nhận nhân viên mới
+- Quản lý hợp đồng, hồ sơ nhân sự và chấm công
+- Lương, phúc lợi và bảo hiểm
+- Đào tạo, phát triển và đánh giá năng lực
+- Xây dựng nội quy, bộ quy tắc ứng xử và văn hóa công ty
+Địa điểm làm việc: trụ sở Quận 3 và hỗ trợ văn phòng Cầu Giấy từ xa hoặc theo lịch công tác.
+
+2.4. Phòng Kinh doanh (Sales)
+Chức năng chính:
+- Tư vấn và bán các gói SaoMai POS (Basic, Pro, Enterprise)
+- Xây dựng bảng giá, chính sách chiết khấu và hoa hồng
+- Chăm sóc khách hàng hiện hữu, xử lý gia hạn
+- Quản lý quan hệ đại lý và đối tác phân phối
+- Điều phối đơn hàng và phối hợp triển khai
+Địa điểm làm việc: có nhân sự tại cả Quận 3 và Cầu Giấy.
+
+2.5. Phòng Công nghệ thông tin (IT)
+Chức năng chính:
+- Phát triển, vận hành và bảo trì sản phẩm SaoMai POS
+- Quản lý hạ tầng, mạng, thiết bị và tài khoản nhân viên
+- An toàn thông tin, sao lưu và khôi phục dữ liệu
+- Hỗ trợ kỹ thuật nội bộ và xử lý sự cố
+Địa điểm làm việc: có nhân sự tại cả Quận 3 và Cầu Giấy.
+
+2.6. Hai địa điểm làm việc
+- Trụ sở Quận 3, TP.HCM: nơi đặt Ban Giám đốc và đa số nhân viên của ba phòng ban.
+- Văn phòng Cầu Giấy, Hà Nội: phục vụ khách hàng khu vực phía Bắc, có đội kinh doanh và kỹ thuật tại chỗ.
+3. ĐẦU MỐI LIÊN HỆ
+
+3.1. Bảng đầu mối chính
+
+  Phòng ban            Email đầu mối       Nội dung liên hệ
+  Nhân sự (HR)         hr@saomai.vn        Hợp đồng, phiếu lương, nghỉ phép, tuyển dụng, đào tạo
+  Kinh doanh (Sales)   sales@saomai.vn     Khách hàng, báo giá, hợp đồng bán hàng, đại lý
+  Công nghệ thông tin  it@saomai.vn        Thiết bị, tài khoản, mạng, sự cố kỹ thuật
+
+3.2. Hotline IT nội bộ
+Hotline IT nội bộ: 1900. Nhân viên gọi số này khi gặp sự cố cần xử lý gấp như mất kết nối, không đăng nhập được hoặc nghi ngờ lộ thông tin. Với các yêu cầu không gấp, vui lòng gửi email it@saomai.vn để được ghi nhận và theo dõi.
+
+3.3. Đầu mối an toàn thông tin
+Email lừa đảo hoặc nghi ngờ tấn công cần được báo riêng đến security@saomai.vn theo hướng dẫn tại tài liệu IT-SEC-004.
+
+3.4. Cách chọn đúng đầu mối
+- Vấn đề về lương, hợp đồng, nghỉ phép: gửi hr@saomai.vn
+- Vấn đề về khách hàng, báo giá: gửi sales@saomai.vn
+- Máy tính hỏng, quên mật khẩu, cần cấp quyền: gửi it@saomai.vn hoặc gọi hotline IT
+- Chưa chắc thuộc phòng nào: hỏi quản lý trực tiếp hoặc gửi hr@saomai.vn, phòng Nhân sự sẽ chuyển đến đúng nơi.
+
+4. QUY TẮC LÀM VIỆC GIỮA CÁC PHÒNG
+
+4.1. Nguyên tắc phối hợp
+- Mỗi yêu cầu liên phòng cần có người gửi, người nhận và hạn xử lý rõ ràng.
+- Yêu cầu nên gửi bằng email vào hộp thư đầu mối để được ghi nhận, tránh chỉ nhắn riêng.
+- Phòng nhận phản hồi xác nhận trong ngày làm việc, kể cả khi chưa có giải pháp ngay.
+
+4.2. Phối hợp thường gặp
+- Nhân sự và IT: cấp tài khoản và thiết bị cho nhân viên mới, thu hồi khi nghỉ việc.
+- Kinh doanh và IT: triển khai khách hàng mới và xử lý sự cố của khách hàng.
+- Nhân sự và Kinh doanh: tuyển dụng, đào tạo kỹ năng bán hàng và các chương trình nội bộ.
+
+4.3. Leo thang
+Nếu yêu cầu chưa được giải quyết đúng hạn, người gửi trao đổi với quản lý của mình để làm việc với quản lý phòng nhận. Trường hợp vẫn chưa thống nhất, vấn đề được đưa lên Ban Giám đốc.
+
+5. PHÂN QUYỀN TRUY CẬP TÀI LIỆU
+
+5.1. Nguyên tắc
+Tài liệu nội bộ được phân loại theo phạm vi truy cập:
+- Công khai toàn công ty: mọi nhân viên đã đăng nhập đều xem được.
+- Nội bộ phòng ban: chỉ nhân viên cùng phòng ban xem được.
+- Hạn chế: chỉ quản lý của phòng ban phụ trách xem được.
+
+5.2. Người quản trị hệ thống
+Tài khoản quản trị do phòng IT quản lý và có quyền xem tất cả tài liệu phục vụ vận hành. Việc sử dụng quyền này được ghi nhật ký.
+
+6. CÂU HỎI THƯỜNG GẶP
+
+6.1. Tôi nên gửi email nào khi quên mật khẩu?
+Gửi it@saomai.vn hoặc gọi hotline IT nội bộ 1900 nếu cần gấp. Quy định mật khẩu xem IT-PWD-006.
+
+6.2. Tôi muốn hỏi về phiếu lương thì liên hệ ai?
+Gửi email hr@saomai.vn.
+
+6.3. Khách hàng hỏi báo giá thì tôi chuyển cho ai?
+Chuyển cho sales@saomai.vn. Nhân viên ngoài phòng Kinh doanh không tự báo giá cho khách hàng.
+
+6.4. Văn phòng Hà Nội có đầu mối riêng không?
+Không. Ba hộp thư đầu mối ở mục 3.1 phục vụ cả hai địa điểm.
+
+7. CẬP NHẬT TÀI LIỆU
+
+Phòng Nhân sự rà soát tài liệu này mỗi năm một lần hoặc khi có thay đổi về cơ cấu và đầu mối. Phiên bản đang hiệu lực được ghi ở phần đầu tài liệu. Góp ý xin gửi hr@saomai.vn.
