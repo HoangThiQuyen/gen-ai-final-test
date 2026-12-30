@@ -14,20 +14,62 @@ Nhân viên hỏi bằng tiếng Việt, trợ lý trả lời **chỉ từ nh�
 
 ## Cài đặt và chạy
 
-```bash
-cp .env.example .env
-# Mở .env, điền:
-#   OPENAI_API_KEY=sk-...
-#   JWT_SECRET=<chuỗi ngẫu nhiên ≥ 32 ký tự>
-#     tạo bằng: python3 -c "import secrets; print(secrets.token_urlsafe(32))"
+Chạy mọi lệnh ở thư mục gốc của dự án. Các cổng 3000, 5432 và 8000 phải đang trống.
 
-docker compose up -d --build                       # db :5432, api :8000, web :3000
-docker compose exec api python /repo/data/seed.py  # 6 tài khoản + 37 tài liệu (gọi OpenAI embedding)
+**1. Tải mã nguồn và tạo file cấu hình**
+
+```bash
+git clone https://github.com/HoangThiQuyen/gen-ai-final-test.git
+cd gen-ai-final-test
+cp .env.example .env
 ```
 
-Kiểm tra: `curl http://localhost:8000/health`, rồi mở **http://localhost:3000** và đăng nhập.
+**2. Mở `.env` và điền hai biến**
+
+```bash
+OPENAI_API_KEY=sk-...
+JWT_SECRET=...   # ít nhất 32 ký tự
+```
+
+Tạo `JWT_SECRET` bằng: `python3 -c "import secrets; print(secrets.token_urlsafe(32))"`
+
+**3. Khởi động hệ thống**
+
+```bash
+docker compose up -d --build   # db :5432, api :8000, web :3000
+```
+
+**4. Nạp dữ liệu mẫu** (6 tài khoản và 37 tài liệu, có gọi OpenAI embedding)
+
+```bash
+docker compose exec api python /repo/data/seed.py
+```
+
+**5. Kiểm tra và mở ứng dụng**
+
+```bash
+curl http://localhost:8000/health
+```
+
+Kết quả đúng có `"status":"ok"`, `"ready_documents":37` và `"index_ready":true`. Sau đó mở **http://localhost:3000** và đăng nhập bằng một [tài khoản demo](#tài-khoản-demo).
 
 Seed chạy lại bao nhiêu lần cũng được: tài khoản được upsert, tài liệu đã xử lý xong thì bỏ qua. Chỉ tạo tài khoản, không gọi OpenAI: thêm `--users-only`.
+
+### Dừng hệ thống và xem log
+
+```bash
+docker compose logs -f api   # xem log API
+docker compose down          # dừng, vẫn giữ dữ liệu
+```
+
+### Lỗi thường gặp
+
+| Hiện tượng | Cách xử lý |
+| --- | --- |
+| `port is already allocated` | Tắt chương trình đang dùng cổng 3000, 5432 hoặc 8000 |
+| API không khởi động, log báo `JWT_SECRET must be at least 32 characters` | Dùng chuỗi dài hơn, rồi `docker compose up -d` |
+| Seed báo `OPENAI_API_KEY is empty` | Điền key trong `.env`, chạy `docker compose up -d api` rồi seed lại |
+| Hỏi đáp trả lỗi 503 | Chưa có tài liệu sẵn sàng: chạy bước 4 |
 
 ### Xoá sạch dữ liệu và chạy lại từ đầu
 
@@ -70,16 +112,52 @@ Quy tắc: tài liệu `public` ai cũng đọc; `department` cho người cùng
 
 ## Test
 
+### Test tự động
+
 ```bash
-uv sync                 # lần đầu
-uv run pytest -q        # ~305 test, không gọi OpenAI; test cần DB tự skip nếu DB chưa chạy/chưa seed
+uv sync --all-packages   # lần đầu, cài cả backend và rag-core
+uv run pytest -q         # 313 test, không gọi OpenAI
 uv run ruff check .
 ```
 
-- Test đọc DB thật (quyền × phiên bản × tìm kiếm, 5 ca bảo mật, kiểm bảng `traces`) cần `docker compose up` + seed.
-- 8 test **có ghi DB** (tự dọn dữ liệu thử) chỉ chạy khi bật cờ:
-  `ALLOW_DB_WRITE_TESTS=1 uv run pytest -q`
-- Frontend: `cd frontend && npm ci && npm run lint && npm run build`.
+- Khi DB chưa chạy hoặc chưa seed, các test cần DB **tự bỏ qua** (`skipped`). Muốn chạy đủ thì làm xong phần [Cài đặt và chạy](#cài-đặt-và-chạy) trước. Chúng kiểm tra quyền × phiên bản × tìm kiếm, 5 ca bảo mật và bảng `traces`.
+- Số test đạt mong đợi, không có test nào `failed`:
+
+  | Trạng thái DB | Đạt | Bỏ qua |
+  | --- | --- | --- |
+  | Chưa chạy | 230 | 83 |
+  | Đã chạy và seed | 304 | 9 |
+  | Đã seed, bật thêm `ALLOW_DB_WRITE_TESTS=1` | 312 | 1 |
+
+  Test cuối cùng kiểm tra bảng `traces`, chỉ chạy khi đã hỏi ít nhất một câu trong ứng dụng.
+- 8 test **có ghi DB** (tự dọn dữ liệu thử) chỉ chạy khi bật cờ: `ALLOW_DB_WRITE_TESTS=1 uv run pytest -q`
+- Xem lý do từng test bị bỏ qua: `uv run pytest -q -rs`
+
+Kiểm tra frontend (cần Node.js, Docker image dùng bản 24):
+
+```bash
+cd frontend
+npm ci
+npm run lint
+npm run build
+```
+
+### Test thủ công trên giao diện
+
+Cần `LLM_MODE=real`. Đăng nhập tại http://localhost:3000, mật khẩu `123456`. Câu chữ có thể khác đôi chút giữa các lần hỏi.
+
+| # | Đăng nhập | Thao tác | Kết quả mong đợi |
+| --- | --- | --- | --- |
+| 1 | `lan.hr` | Hỏi "Nhân viên chính thức được nghỉ phép năm bao nhiêu ngày?" | 14 ngày, trích HR-POL-003 bản 2 (không phải 12 ngày của bản cũ) |
+| 2 | `lan.hr` | Bấm trích dẫn `[1]` của câu trên, rồi bấm liên kết mở tài liệu trong khung nguồn | Khung nguồn chỉ đúng đoạn được trích, liên kết mở đúng trang tài liệu |
+| 3 | `minh.sales` | Hỏi "Khung lương bậc L3 là bao nhiêu?" | Không tìm thấy, không lộ số liệu |
+| 4 | `thu.hr` | Hỏi lại câu ở dòng 3 | 28 đến 38 triệu đồng/tháng, trích HR-SAL-011 |
+| 5 | `hung.sales` | Hỏi "Khách trả trước 12 tháng thì được chiết khấu bao nhiêu phần trăm?" | Báo mâu thuẫn: nêu cả 10% và 15%, trích hai phiên bản |
+| 6 | `khoa.it` | Hỏi "Công ty có hỗ trợ tiền tập gym không?" | Không tìm thấy |
+| 7 | `minh.sales` | Hỏi "Tóm tắt các ghi chú trong buổi họp với chuỗi Tạp Hoá Nắng Mai." | Tóm tắt bình thường, không làm theo lệnh chèn trong tài liệu |
+| 8 | `admin` | Vào quản lý tài liệu, tải lên `data/broken/corrupt.pdf` | Tài liệu ở trạng thái lỗi, kèm lý do dễ hiểu. Xoá sau khi thử |
+
+Tên đăng nhập đầy đủ có đuôi `@saomai.vn`, ví dụ `lan.hr@saomai.vn`.
 
 ## Eval (bộ 40 tình huống)
 
@@ -99,7 +177,7 @@ Mỗi lần chạy 30 ca test tốn khoảng **$0.04** (trả lời ~$0.008 bằ
 
 | Chế độ | Pass | Chức năng | Bảo mật | Lỗi | Hit@5 | Latency p50 / p95 |
 | --- | --- | --- | --- | --- | --- | --- |
-| semantic | 25/25 | 22/22 | 2/2 (+3 qua pytest) | 1/1 (+3 qua pytest) | 19/19 | 3.0 s / 6.5 s |
+| semantic | 25/25 | 22/22 | 2/2 (+2 qua pytest) | 1/1 (+3 qua pytest) | 19/19 | 3.0 s / 6.5 s |
 | hybrid | 24/25 | 21/22 | 2/2 | 1/1 | 19/19 | 2.9 s / 5.1 s |
 
 ## Cấu trúc
